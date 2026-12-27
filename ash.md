@@ -18,11 +18,9 @@ Custom ASH appearance and aliases
 
 ## Profile
 
+`ENV` is honored by ash for **interactive** shells only.
+
 `/etc/profile` | `/etc/profile.d/*`
-
-`ENV` is honored by ash for **interactive** shells only. Bash ignores it
-unless run in POSIX mode, so this is safe in a shared `/etc/profile`.
-
 ```sh
 #
 # /etc/profile
@@ -38,12 +36,9 @@ export ENV="/etc/ash.ashrc"
 
 ## Aliases
 
+This file is sourced by the RC below; on its own it does nothing.
+
 `/etc/aliases.ashrc`
-
-ash has no `function` keyword — use POSIX `name() { …; }`. This file is
-sourced by the RC below; on its own it does nothing. `--color=auto` assumes
-GNU or busybox `ls`/`grep`.
-
 ```sh
 #
 # /etc/aliases.ashrc
@@ -63,13 +58,9 @@ alias grep='grep --color=auto'
 
 ## RC
 
+Everything runs only for interactive shells (`case "$-" in *i*)`).
+
 `/etc/ash.ashrc`
-
-Everything runs only for interactive shells (`case "$-" in *i*)`). ash has no
-`PROMPT_COMMAND`, so the prompt stays live two ways: `${pwd_short}` is left
-literal inside `PS1` for ash to re-expand on every prompt, and a `cd` wrapper
-refreshes that variable whenever the directory changes.
-
 ```sh
 #
 # /etc/ash.ashrc
