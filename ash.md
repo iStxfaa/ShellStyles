@@ -99,4 +99,4 @@ esac
 (...)
 ```
 
-<p align="right">(<a href="#top">&uarr; Top</a>)</p>
+<p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
