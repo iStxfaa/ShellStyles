@@ -24,9 +24,6 @@ Custom ASH appearance and aliases
 
 `/etc/profile` | `/etc/profile.d/*`
 
-<p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
-
----
 
 ## Aliases
 
@@ -34,9 +31,6 @@ This file is sourced by the RC below; on its own it does nothing.
 
 `/etc/aliases.ashrc`
 
-<p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
-
----
 
 ## RC
 
