@@ -1,6 +1,6 @@
 # ShellStyles
 
-Minimalist, consistent terminal prompts and shared aliases for **Bash** and **Fish**—featuring exit status indicators, command execution timers, and root-aware styling.
+Minimalist, consistent terminal prompts and shared aliases for most popular shells: **Ash**, **Bash**, **Fish** and **Zsh** —featuring exit status indicators, command execution timers, and root-aware styling.
 
 ## Previews
 
