@@ -34,22 +34,6 @@ plugins=(git sudo-prompt-char)
 Oh My Zsh automatically sources every *.zsh file inside $ZSH_CUSTOM (default: ~/.oh-my-zsh/custom/).
 
 `$ZSH_CUSTOM/aliases.zsh`
-```zsh
-#
-# $ZSH_CUSTOM/aliases.zsh
-#
-
-alias sudo='doas'
-alias please='doas'
-alias pls='doas'
-
-alias up='yay -S'
-
-alias fls='ls -liah'
-alias la='ls -a'
-
-# (...)
-```
 
 <p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
 
