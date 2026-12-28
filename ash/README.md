@@ -7,7 +7,7 @@ Custom ASH appearance and aliases
 | File | Role |
 | --- | --- |
 | `/etc/profile` | Exports `ENV` so interactive ash loads the RC |
-| `/etc/aliases.ashrc` | POSIX functions and aliases |
+| `/etc/aliases.ash` | POSIX functions and aliases |
 | `/etc/ash.ashrc` | Interactive RC: colors, identity, live-cwd prompt |
 
 ## Table of Contents
@@ -29,7 +29,7 @@ Custom ASH appearance and aliases
 
 This file is sourced by the RC below; on its own it does nothing.
 
-`/etc/aliases.ashrc`
+`/etc/aliases.ash`
 
 
 ## RC
