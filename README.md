@@ -4,10 +4,10 @@ Minimalist, consistent terminal prompts and shared aliases for most popular shel
 
 ## Shells
 
-* [**ASH**](https://github.com/iStxfaa/ShellStyles/ash)
-* [**BASH**](https://github.com/iStxfaa/ShellStyles/bash)
-* [**FISH**](https://github.com/iStxfaa/ShellStyles/fish)
-* [**ZSH**](https://github.com/iStxfaa/ShellStyles/zsh)
+* [**ASH**](https://github.com/iStxfaa/ShellStyles/tree/main/ash)
+* [**BASH**](https://github.com/iStxfaa/ShellStyles/tree/main/bash)
+* [**FISH**](https://github.com/iStxfaa/ShellStyles/tree/main/fish)
+* [**ZSH**](https://github.com/iStxfaa/ShellStyles/tree/main/zsh)
 
 ## Previews
 
