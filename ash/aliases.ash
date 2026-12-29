@@ -1,5 +1,5 @@
 #
-# /etc/aliases.ashrc
+# /etc/aliases.ash
 #
 
 # Functions
