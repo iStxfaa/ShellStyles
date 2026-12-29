@@ -4,20 +4,15 @@
 
 Custom ASH appearance and aliases
 
-| File | Role |
-| --- | --- |
-| `/etc/profile` | Exports `ENV` so interactive ash loads the RC |
-| `/etc/aliases.ash` | POSIX functions and aliases |
-| `/etc/ash.ashrc` | Interactive RC: colors, identity, live-cwd prompt |
-
 ## Table of Contents
 
 * [Previews](#previews)
   + [Root](#root)
   + [Rootless](#rootless)
-* [Profile](#profile)
-* [Aliases](#aliases)
-* [RC](#rc)
+* [Files](#files)
+  + [Profile](#profile)
+  + [Aliases](#aliases)
+  + [RC](#rc)
 
 ---
 
@@ -39,25 +34,24 @@ Custom ASH appearance and aliases
 
 ---
 
+## Files
 
-## Profile
+| File | Role |
+| --- | --- |
+| `/etc/profile` | Exports `ENV` so interactive ash loads the RC |
+| `/etc/aliases.ash` | POSIX functions and aliases |
+| `/etc/ash.ashrc` | Interactive RC: colors, identity, live-cwd prompt |
 
-`ENV` is honored by ash for **interactive** shells only.
+### Aliases
 
-`/etc/profile` | `/etc/profile.d/*`
+`/etc/aliases.ash` - This file is sourced by the RC below; on its own it does nothing.
 
+### RC
 
-## Aliases
+`/etc/ash.ashrc` - Everything runs only for interactive shells (`case "$-" in *i*)`).
 
-This file is sourced by the RC below; on its own it does nothing.
+### Profile
 
-`/etc/aliases.ash`
-
-
-## RC
-
-Everything runs only for interactive shells (`case "$-" in *i*)`).
-
-`/etc/ash.ashrc`
+`/etc/profile` | `/etc/profile.d/*` - `ENV` is honored by ash for **interactive** shells only.
 
 <p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
