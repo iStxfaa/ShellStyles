@@ -35,6 +35,8 @@ Custom ASH appearance and aliases
   ╰─ $
 ```
 
+<p align="right">(<a href="#top">&uarr; Back to top</a>)</p>
+
 ---
 
 
