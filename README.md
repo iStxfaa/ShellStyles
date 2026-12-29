@@ -2,6 +2,13 @@
 
 Minimalist, consistent terminal prompts and shared aliases for most popular shells: **Ash**, **Bash**, **Fish** and **Zsh** —featuring exit status indicators, command execution timers, and root-aware styling.
 
+## Shells
+
+* (**ASH**)[https://github.com/iStxfaa/ShellStyles/ash]
+* (**BASH**)[https://github.com/iStxfaa/ShellStyles/bash]
+* (**FISH**)[https://github.com/iStxfaa/ShellStyles/fish]
+* (**ZSH**)[https://github.com/iStxfaa/ShellStyles/zsh]
+
 ## Previews
 
 ### Root
