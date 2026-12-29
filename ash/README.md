@@ -10,9 +10,9 @@ Custom ASH appearance and aliases
   + [Root](#root)
   + [Rootless](#rootless)
 * [Files](#files)
-  + [Profile](#profile)
   + [Aliases](#aliases)
   + [RC](#rc)
+  + [Profile](#profile)
 
 ---
 
