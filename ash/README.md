@@ -12,11 +12,31 @@ Custom ASH appearance and aliases
 
 ## Table of Contents
 
+* [Previews](#previews)
+  + [Root](#root)
+  + [Rootless](#rootless)
 * [Profile](#profile)
 * [Aliases](#aliases)
 * [RC](#rc)
 
 ---
+
+## Previews
+
+### Root
+```text
+  ┌─[ASH]─(root@host)─[~/ShellStyles/ash]  {[0] (123ms)}
+  ╰─ #
+```
+
+### Rootless
+```text
+  ┌─[ASH]─(user@host)─[~/ShellStyles/ash]  {[0] (123ms)}
+  ╰─ $
+```
+
+---
+
 
 ## Profile
 
