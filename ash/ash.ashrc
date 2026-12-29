@@ -96,7 +96,7 @@ case "$-" in
   ${c_rst}${c_gray}┌─${c_gray}[${c_white}ASH${c_gray}]─(${user_color}${cur_user}${c_rst}${c_white}@${c_cyan}${host_short}${c_gray})─${c_gray}[${c_blue}\${pwd_short}${c_gray}]  \$(_ash_meta \$?)
   ${c_gray}╰─ ${arrow_color}${prompt_char}${c_rst} "
 
-        [ -r /etc/aliases.ashrc ] && . /etc/aliases.ashrc
+        [ -r /etc/aliases.ash ] && . /etc/aliases.ash
         ;;
 esac
 
